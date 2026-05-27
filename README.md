@@ -1,4 +1,4 @@
-<img width="912" height="653" alt="image" src="https://github.com/user-attachments/assets/edca9ea8-0754-4f05-a60d-aa98d91a9e1c" /># 📈 SmartStockAnalyzer — AI-Powered Stock Market Intelligence Platform
+# 📈 SmartStockAnalyzer — AI-Powered Stock Market Intelligence Platform
 
 > A full-stack, AI-driven stock market analysis platform that delivers real-time stock data, ML-based price predictions, sentiment analysis, portfolio optimization, and an interactive trading dashboard — built for both NSE (India) and global markets.
 
