@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+backend/node_modules/
+smartStockAnalyzer/node_modules/
+
+# Python virtual environments
+venv/
+.venv/
+ai-prediction-model/venv/
+
+# Environment files
+.env
+backend/.env
+smartStockAnalyzer/.env
+ai-prediction-model/.env
+
+# Build folders
+dist/
+build/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+
+# Netlify / deployment
+.netlify/
+
+# Temporary files
+tmp/
+temp/
