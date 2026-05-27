@@ -301,22 +301,58 @@ Then visit **http://localhost:5173** in your browser.
 
 ## 📸 Project Screenshots / Output
 
-> _Add screenshots of the application here once available._
->
-> Suggested screenshots to include:
-> - Dashboard with live stock prices
-> - AI Prediction chart for a stock
-> - Portfolio Optimizer output
-> - Backtesting results view
-> - News & Sentiment feed
-> - Login / Signup page
+### 🏠 Landing Page
+![Landing Page](./screenshots/landing-page.png)
 
-To add a screenshot:
-```markdown
-![Dashboard](./screenshots/dashboard.png)
-![AI Prediction](./screenshots/ai-prediction.png)
-```
+---
 
+### 📊 Dashboard — Overview
+![Dashboard Main](./screenshots/dashboard-main.png)
+
+---
+
+### 📈 Dashboard — Popular Stocks & Top Movers
+![Popular Stocks and Top Movers](./screenshots/dashboard-popular-stocks.png)
+
+---
+
+### ⭐ Dashboard — Favorites & Recent Analyses
+![Favorites and Recent Analyses](./screenshots/dashboard-favorites-history.png)
+
+---
+
+### 🔍 Analyze — Key Metrics, RSI & MACD Charts
+![Analyze Key Metrics](./screenshots/analyze-key-metrics.png)
+
+---
+
+### 🤖 Analyze — AI Prediction Engine
+![AI Prediction Engine](./screenshots/analyze-ai-prediction.png)
+
+---
+
+### ⚖️ Compare Stocks
+![Compare Stocks](./screenshots/compare-stocks.png)
+
+---
+
+### 📋 Analysis History
+![Analysis History](./screenshots/analysis-history.png)
+
+---
+
+### ⚡ Top Movers
+![Top Movers](./screenshots/top-movers.png)
+
+---
+
+### 🌟 My Favorites
+![My Favorites](./screenshots/favorites.png)
+
+---
+
+### 📰 Stock News & Sentiment
+![Stock News](./screenshots/stock-news.png)
 
 ---
 
